@@ -1,0 +1,8 @@
+[package]
+name = "meter-billing-lab"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline municipal meter billing reconciliation starter"
+
+[dependencies]

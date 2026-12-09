@@ -1,0 +1,4 @@
+BillSegment BS-SYN-077 (estimated): 200 kWh x R2.00 = R400.00
+UsageTransaction UT-SYN-077 is marked used on bill (D1YS); corrected use is 130 kWh.
+Credit indicated: R140.00 (70 kWh x R2.00).
+Next period opening read: UNKNOWN (not inferred).
